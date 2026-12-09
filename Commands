@@ -16,3 +16,5 @@ docker pull localhost:5000/anil-demo-app:1
 
 docker rm -f local-registry
 docker ps --filter "name=local-registry"
+localhost:5000/v2/_catalog
+docker pull locahost:5000/abh-app
